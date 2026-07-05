@@ -1,0 +1,1020 @@
+2026-06-26T13:15:08.602+05:30  INFO 10804 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : Starting BookstoreApplication using Java 21.0.11 with PID 10804 (C:\Users\91997\OneDrive\Desktop\bookstore\target\classes started by 91997 in C:\Users\91997\OneDrive\Desktop\bookstore)
+2026-06-26T13:15:08.602+05:30 DEBUG 10804 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : Running with Spring Boot v3.3.0, Spring v6.1.8
+2026-06-26T13:15:08.602+05:30  INFO 10804 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-26T13:15:08.662+05:30  INFO 10804 --- [Online Bookstore API] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-26T13:15:08.662+05:30  INFO 10804 --- [Online Bookstore API] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-26T13:15:09.097+05:30  WARN 10804 --- [Online Bookstore API] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanDefinitionStoreException: I/O failure while processing configuration class [com.bookstore.BookstoreApplication]
+2026-06-26T13:15:09.504+05:30 ERROR 10804 --- [Online Bookstore API] [restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanDefinitionStoreException: I/O failure while processing configuration class [com.bookstore.BookstoreApplication]
+	at org.springframework.context.annotation.ConfigurationClassParser.processConfigurationClass(ConfigurationClassParser.java:251) ~[spring-context-6.1.8.jar:6.1.8]
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:197) ~[spring-context-6.1.8.jar:6.1.8]
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:165) ~[spring-context-6.1.8.jar:6.1.8]
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:417) ~[spring-context-6.1.8.jar:6.1.8]
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:290) ~[spring-context-6.1.8.jar:6.1.8]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:349) ~[spring-context-6.1.8.jar:6.1.8]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:118) ~[spring-context-6.1.8.jar:6.1.8]
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:788) ~[spring-context-6.1.8.jar:6.1.8]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:606) ~[spring-context-6.1.8.jar:6.1.8]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.3.0.jar:3.3.0]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754) ~[spring-boot-3.3.0.jar:3.3.0]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456) ~[spring-boot-3.3.0.jar:3.3.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335) ~[spring-boot-3.3.0.jar:3.3.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363) ~[spring-boot-3.3.0.jar:3.3.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352) ~[spring-boot-3.3.0.jar:3.3.0]
+	at com.bookstore.BookstoreApplication.main(BookstoreApplication.java:27) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50) ~[spring-boot-devtools-3.3.0.jar:3.3.0]
+Caused by: java.io.FileNotFoundException: class path resource [com/bookstore/config/SwaggerConfig.class] cannot be opened because it does not exist
+	at org.springframework.core.io.ClassPathResource.getInputStream(ClassPathResource.java:215) ~[spring-core-6.1.8.jar:6.1.8]
+	at org.springframework.core.type.classreading.SimpleMetadataReader.getClassReader(SimpleMetadataReader.java:54) ~[spring-core-6.1.8.jar:6.1.8]
+	at org.springframework.core.type.classreading.SimpleMetadataReader.<init>(SimpleMetadataReader.java:48) ~[spring-core-6.1.8.jar:6.1.8]
+	at org.springframework.core.type.classreading.SimpleMetadataReaderFactory.getMetadataReader(SimpleMetadataReaderFactory.java:103) ~[spring-core-6.1.8.jar:6.1.8]
+	at org.springframework.boot.type.classreading.ConcurrentReferenceCachingMetadataReaderFactory.createMetadataReader(ConcurrentReferenceCachingMetadataReaderFactory.java:86) ~[spring-boot-3.3.0.jar:3.3.0]
+	at org.springframework.boot.type.classreading.ConcurrentReferenceCachingMetadataReaderFactory.getMetadataReader(ConcurrentReferenceCachingMetadataReaderFactory.java:73) ~[spring-boot-3.3.0.jar:3.3.0]
+	at org.springframework.core.type.classreading.SimpleMetadataReaderFactory.getMetadataReader(SimpleMetadataReaderFactory.java:81) ~[spring-core-6.1.8.jar:6.1.8]
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:188) ~[spring-context-6.1.8.jar:6.1.8]
+	at org.springframework.context.annotation.ConfigurationClassParser.doProcessConfigurationClass(ConfigurationClassParser.java:314) ~[spring-context-6.1.8.jar:6.1.8]
+	at org.springframework.context.annotation.ConfigurationClassParser.processConfigurationClass(ConfigurationClassParser.java:246) ~[spring-context-6.1.8.jar:6.1.8]
+	... 18 common frames omitted
+
+2026-06-26T13:15:52.416+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : Starting BookstoreApplication using Java 21.0.11 with PID 24016 (C:\Users\91997\OneDrive\Desktop\bookstore\target\classes started by 91997 in C:\Users\91997\OneDrive\Desktop\bookstore)
+2026-06-26T13:15:52.417+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : Running with Spring Boot v3.3.0, Spring v6.1.8
+2026-06-26T13:15:52.419+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-26T13:15:52.462+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-26T13:15:52.463+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-26T13:15:53.548+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-26T13:15:53.642+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 85 ms. Found 11 JPA repository interfaces.
+2026-06-26T13:15:54.383+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-06-26T13:15:54.396+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-26T13:15:54.396+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.24]
+2026-06-26T13:15:54.445+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2026-06-26T13:15:54.445+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1982 ms
+2026-06-26T13:15:54.673+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-26T13:15:54.821+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5f7e2de8
+2026-06-26T13:15:54.822+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-26T13:15:54.945+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-26T13:15:55.020+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-06-26T13:15:55.056+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-26T13:15:55.370+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-26T13:15:55.440+05:30  WARN 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-26T13:15:56.520+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-26T13:15:56.559+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    create table books (
+        id bigint not null auto_increment,
+        active bit not null,
+        author varchar(150) not null,
+        average_rating float(53) not null,
+        cover_image_url varchar(500),
+        created_at datetime(6),
+        description TEXT,
+        discount_price decimal(10,2),
+        isbn varchar(20) not null,
+        language varchar(10),
+        pages integer,
+        price decimal(10,2) not null,
+        published_date date,
+        publisher varchar(255),
+        title varchar(255) not null,
+        total_reviews integer not null,
+        updated_at datetime(6),
+        category_id bigint not null,
+        primary key (id)
+    ) engine=InnoDB
+2026-06-26T13:15:56.600+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    create table cart_items (
+        id bigint not null auto_increment,
+        quantity integer not null,
+        unit_price decimal(10,2) not null,
+        book_id bigint not null,
+        cart_id bigint not null,
+        primary key (id)
+    ) engine=InnoDB
+2026-06-26T13:15:56.616+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    create table carts (
+        id bigint not null auto_increment,
+        created_at datetime(6),
+        updated_at datetime(6),
+        user_id bigint not null,
+        primary key (id)
+    ) engine=InnoDB
+2026-06-26T13:15:56.629+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    create table categories (
+        id bigint not null auto_increment,
+        active bit not null,
+        created_at datetime(6),
+        description TEXT,
+        name varchar(100) not null,
+        updated_at datetime(6),
+        parent_id bigint,
+        primary key (id)
+    ) engine=InnoDB
+2026-06-26T13:15:56.640+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    create table inventory (
+        id bigint not null auto_increment,
+        low_stock_threshold integer not null,
+        quantity integer not null,
+        updated_at datetime(6),
+        book_id bigint not null,
+        primary key (id)
+    ) engine=InnoDB
+2026-06-26T13:15:56.650+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    create table order_items (
+        id bigint not null auto_increment,
+        quantity integer not null,
+        subtotal decimal(10,2) not null,
+        unit_price decimal(10,2) not null,
+        book_id bigint not null,
+        order_id bigint not null,
+        primary key (id)
+    ) engine=InnoDB
+2026-06-26T13:15:56.661+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    create table orders (
+        id bigint not null auto_increment,
+        created_at datetime(6),
+        delivered_at datetime(6),
+        discount_amount decimal(10,2),
+        final_amount decimal(10,2),
+        notes TEXT,
+        order_number varchar(30) not null,
+        shipping_address TEXT,
+        status enum ('CANCELLED','CONFIRMED','DELIVERED','PENDING','PROCESSING','REFUNDED','SHIPPED') not null,
+        total_amount decimal(10,2) not null,
+        updated_at datetime(6),
+        user_id bigint not null,
+        primary key (id)
+    ) engine=InnoDB
+2026-06-26T13:15:56.674+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    create table payments (
+        id bigint not null auto_increment,
+        amount decimal(10,2) not null,
+        created_at datetime(6),
+        gateway_response TEXT,
+        method enum ('COD','CREDIT_CARD','DEBIT_CARD','NET_BANKING','UPI','WALLET') not null,
+        paid_at datetime(6),
+        status enum ('FAILED','PENDING','REFUNDED','SUCCESS') not null,
+        transaction_id varchar(50) not null,
+        updated_at datetime(6),
+        order_id bigint not null,
+        primary key (id)
+    ) engine=InnoDB
+2026-06-26T13:15:56.685+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    create table reviews (
+        id bigint not null auto_increment,
+        approved bit not null,
+        comment TEXT,
+        created_at datetime(6),
+        rating integer not null,
+        title varchar(200),
+        updated_at datetime(6),
+        book_id bigint not null,
+        user_id bigint not null,
+        primary key (id)
+    ) engine=InnoDB
+2026-06-26T13:15:56.694+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    create table users (
+        id bigint not null auto_increment,
+        active bit not null,
+        address TEXT,
+        created_at datetime(6),
+        email varchar(100) not null,
+        first_name varchar(60) not null,
+        last_name varchar(60) not null,
+        password varchar(255) not null,
+        phone varchar(15),
+        role enum ('ADMIN','CUSTOMER') not null,
+        updated_at datetime(6),
+        username varchar(50) not null,
+        primary key (id)
+    ) engine=InnoDB
+2026-06-26T13:15:56.705+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    create table wishlist_items (
+        id bigint not null auto_increment,
+        added_at datetime(6),
+        book_id bigint not null,
+        wishlist_id bigint not null,
+        primary key (id)
+    ) engine=InnoDB
+2026-06-26T13:15:56.714+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    create table wishlists (
+        id bigint not null auto_increment,
+        created_at datetime(6),
+        user_id bigint not null,
+        primary key (id)
+    ) engine=InnoDB
+2026-06-26T13:15:56.724+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    create index idx_book_isbn 
+       on books (isbn)
+2026-06-26T13:15:56.754+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    create index idx_book_author 
+       on books (author)
+2026-06-26T13:15:56.767+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    create index idx_book_category 
+       on books (category_id)
+2026-06-26T13:15:56.779+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table books 
+       drop index UKkibbepcitr0a3cpk3rfr7nihn
+2026-06-26T13:15:56.781+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table books 
+       add constraint UKkibbepcitr0a3cpk3rfr7nihn unique (isbn)
+2026-06-26T13:15:56.797+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table cart_items 
+       drop index UK32qkiv4vc2kioaiba3ksj9kdi
+2026-06-26T13:15:56.802+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table cart_items 
+       add constraint UK32qkiv4vc2kioaiba3ksj9kdi unique (cart_id, book_id)
+2026-06-26T13:15:56.812+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table carts 
+       drop index UK64t7ox312pqal3p7fg9o503c2
+2026-06-26T13:15:56.814+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table carts 
+       add constraint UK64t7ox312pqal3p7fg9o503c2 unique (user_id)
+2026-06-26T13:15:56.825+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table categories 
+       drop index UKt8o6pivur7nn124jehx7cygw5
+2026-06-26T13:15:56.828+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table categories 
+       add constraint UKt8o6pivur7nn124jehx7cygw5 unique (name)
+2026-06-26T13:15:56.839+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table inventory 
+       drop index UK40q1gt456vvwep3cooa7yf7gc
+2026-06-26T13:15:56.841+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table inventory 
+       add constraint UK40q1gt456vvwep3cooa7yf7gc unique (book_id)
+2026-06-26T13:15:56.848+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    create index idx_order_user 
+       on orders (user_id)
+2026-06-26T13:15:56.861+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    create index idx_order_status 
+       on orders (status)
+2026-06-26T13:15:56.868+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table orders 
+       drop index UKnthkiu7pgmnqnu86i2jyoe2v7
+2026-06-26T13:15:56.869+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table orders 
+       add constraint UKnthkiu7pgmnqnu86i2jyoe2v7 unique (order_number)
+2026-06-26T13:15:56.878+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table payments 
+       drop index UKlryndveuwa4k5qthti0pkmtlx
+2026-06-26T13:15:56.881+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table payments 
+       add constraint UKlryndveuwa4k5qthti0pkmtlx unique (transaction_id)
+2026-06-26T13:15:56.890+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table payments 
+       drop index UK8vo36cen604as7etdfwmyjsxt
+2026-06-26T13:15:56.892+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table payments 
+       add constraint UK8vo36cen604as7etdfwmyjsxt unique (order_id)
+2026-06-26T13:15:56.900+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table reviews 
+       drop index UK8dwwvmbh89prx5sbwddb860tc
+2026-06-26T13:15:56.903+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table reviews 
+       add constraint UK8dwwvmbh89prx5sbwddb860tc unique (user_id, book_id)
+2026-06-26T13:15:56.912+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table users 
+       drop index UK6dotkott2kjsp8vw4d0m25fb7
+2026-06-26T13:15:56.913+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table users 
+       add constraint UK6dotkott2kjsp8vw4d0m25fb7 unique (email)
+2026-06-26T13:15:56.922+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table users 
+       drop index UKr43af9ap4edm43mmtq01oddj6
+2026-06-26T13:15:56.923+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table users 
+       add constraint UKr43af9ap4edm43mmtq01oddj6 unique (username)
+2026-06-26T13:15:56.933+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table wishlist_items 
+       drop index UKl5crn665bd4nf1t7y3wm3kgkw
+2026-06-26T13:15:56.936+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table wishlist_items 
+       add constraint UKl5crn665bd4nf1t7y3wm3kgkw unique (wishlist_id, book_id)
+2026-06-26T13:15:56.947+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table wishlists 
+       drop index UKobh8c909a28dx3aqh4cbdhh25
+2026-06-26T13:15:56.949+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table wishlists 
+       add constraint UKobh8c909a28dx3aqh4cbdhh25 unique (user_id)
+2026-06-26T13:15:56.959+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table books 
+       add constraint FKleqa3hhc0uhfvurq6mil47xk0 
+       foreign key (category_id) 
+       references categories (id)
+2026-06-26T13:15:57.019+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table cart_items 
+       add constraint FKhiu1jw80o45wfiw5tgok1xpkl 
+       foreign key (book_id) 
+       references books (id)
+2026-06-26T13:15:57.060+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table cart_items 
+       add constraint FKpcttvuq4mxppo8sxggjtn5i2c 
+       foreign key (cart_id) 
+       references carts (id)
+2026-06-26T13:15:57.100+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table carts 
+       add constraint FKb5o626f86h46m4s7ms6ginnop 
+       foreign key (user_id) 
+       references users (id)
+2026-06-26T13:15:57.145+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table categories 
+       add constraint FKsaok720gsu4u2wrgbk10b5n8d 
+       foreign key (parent_id) 
+       references categories (id)
+2026-06-26T13:15:57.210+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table inventory 
+       add constraint FKhqmqb0lhe7i8lnvexhw50xpi5 
+       foreign key (book_id) 
+       references books (id)
+2026-06-26T13:15:57.249+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table order_items 
+       add constraint FKi4ptndslo2pyfp9r1x0eulh9g 
+       foreign key (book_id) 
+       references books (id)
+2026-06-26T13:15:57.283+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table order_items 
+       add constraint FKbioxgbv59vetrxe0ejfubep1w 
+       foreign key (order_id) 
+       references orders (id)
+2026-06-26T13:15:57.325+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table orders 
+       add constraint FK32ql8ubntj5uh44ph9659tiih 
+       foreign key (user_id) 
+       references users (id)
+2026-06-26T13:15:57.401+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table payments 
+       add constraint FK81gagumt0r8y3rmudcgpbk42l 
+       foreign key (order_id) 
+       references orders (id)
+2026-06-26T13:15:57.451+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table reviews 
+       add constraint FK6a9k6xvev80se5rreqvuqr7f9 
+       foreign key (book_id) 
+       references books (id)
+2026-06-26T13:15:57.487+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table reviews 
+       add constraint FKcgy7qjc1r99dp117y9en6lxye 
+       foreign key (user_id) 
+       references users (id)
+2026-06-26T13:15:57.528+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table wishlist_items 
+       add constraint FK59s7r7fv02dh66lx97vvmg0xb 
+       foreign key (book_id) 
+       references books (id)
+2026-06-26T13:15:57.568+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table wishlist_items 
+       add constraint FKkem9l8vd14pk3cc4elnpl0n00 
+       foreign key (wishlist_id) 
+       references wishlists (id)
+2026-06-26T13:15:57.608+05:30 DEBUG 24016 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table wishlists 
+       add constraint FK330pyw2el06fn5g28ypyljt16 
+       foreign key (user_id) 
+       references users (id)
+2026-06-26T13:15:57.658+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-26T13:15:58.017+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-26T13:15:59.627+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-26T13:15:59.648+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-06-26T13:15:59.720+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/api'
+2026-06-26T13:15:59.731+05:30  INFO 24016 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : Started BookstoreApplication in 7.78 seconds (process running for 8.717)
+2026-06-26T13:16:00.021+05:30  INFO 24016 --- [Online Bookstore API] [RMI TCP Connection(3)-10.177.90.160] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-26T13:16:00.021+05:30  INFO 24016 --- [Online Bookstore API] [RMI TCP Connection(3)-10.177.90.160] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-26T13:16:00.023+05:30  INFO 24016 --- [Online Bookstore API] [RMI TCP Connection(3)-10.177.90.160] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-06-26T13:17:04.380+05:30  INFO 24016 --- [Online Bookstore API] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-26T13:17:04.386+05:30  INFO 24016 --- [Online Bookstore API] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-26T13:17:04.396+05:30  INFO 24016 --- [Online Bookstore API] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-06-26T13:17:06.439+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : Starting BookstoreApplication using Java 21.0.11 with PID 9032 (C:\Users\91997\OneDrive\Desktop\bookstore\target\classes started by 91997 in C:\Users\91997\OneDrive\Desktop\bookstore)
+2026-06-26T13:17:06.441+05:30 DEBUG 9032 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : Running with Spring Boot v3.3.0, Spring v6.1.8
+2026-06-26T13:17:06.442+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-26T13:17:06.491+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-26T13:17:06.491+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-26T13:17:07.655+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-26T13:17:07.740+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 76 ms. Found 11 JPA repository interfaces.
+2026-06-26T13:17:08.492+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-06-26T13:17:08.505+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-26T13:17:08.506+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.24]
+2026-06-26T13:17:08.560+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2026-06-26T13:17:08.560+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2069 ms
+2026-06-26T13:17:08.828+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-26T13:17:08.970+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6d322c81
+2026-06-26T13:17:08.972+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-26T13:17:09.090+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-26T13:17:09.149+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-06-26T13:17:09.192+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-26T13:17:09.486+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-26T13:17:09.551+05:30  WARN 9032 --- [Online Bookstore API] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-26T13:17:10.724+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-26T13:17:10.767+05:30 DEBUG 9032 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table books 
+       modify column description TEXT
+2026-06-26T13:17:10.782+05:30 DEBUG 9032 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table categories 
+       modify column description TEXT
+2026-06-26T13:17:10.790+05:30 DEBUG 9032 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table orders 
+       modify column notes TEXT
+2026-06-26T13:17:10.801+05:30 DEBUG 9032 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table orders 
+       modify column shipping_address TEXT
+2026-06-26T13:17:10.810+05:30 DEBUG 9032 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table orders 
+       modify column status enum ('CANCELLED','CONFIRMED','DELIVERED','PENDING','PROCESSING','REFUNDED','SHIPPED') not null
+2026-06-26T13:17:10.821+05:30 DEBUG 9032 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table payments 
+       modify column gateway_response TEXT
+2026-06-26T13:17:10.828+05:30 DEBUG 9032 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table payments 
+       modify column method enum ('COD','CREDIT_CARD','DEBIT_CARD','NET_BANKING','UPI','WALLET') not null
+2026-06-26T13:17:10.833+05:30 DEBUG 9032 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table payments 
+       modify column status enum ('FAILED','PENDING','REFUNDED','SUCCESS') not null
+2026-06-26T13:17:10.840+05:30 DEBUG 9032 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table reviews 
+       modify column comment TEXT
+2026-06-26T13:17:10.846+05:30 DEBUG 9032 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table users 
+       modify column address TEXT
+2026-06-26T13:17:10.857+05:30 DEBUG 9032 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table users 
+       modify column role enum ('ADMIN','CUSTOMER') not null
+2026-06-26T13:17:11.052+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-26T13:17:11.393+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-26T13:17:13.065+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-26T13:17:13.075+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-06-26T13:17:13.149+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/api'
+2026-06-26T13:17:13.160+05:30  INFO 9032 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : Started BookstoreApplication in 7.168 seconds (process running for 7.955)
+2026-06-26T13:17:13.516+05:30  INFO 9032 --- [Online Bookstore API] [RMI TCP Connection(1)-10.177.90.160] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-26T13:17:13.516+05:30  INFO 9032 --- [Online Bookstore API] [RMI TCP Connection(1)-10.177.90.160] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-26T13:17:13.518+05:30  INFO 9032 --- [Online Bookstore API] [RMI TCP Connection(1)-10.177.90.160] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-06-26T13:20:34.532+05:30  INFO 9032 --- [Online Bookstore API] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-26T13:20:34.537+05:30  INFO 9032 --- [Online Bookstore API] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-26T13:20:34.547+05:30  INFO 9032 --- [Online Bookstore API] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-06-26T13:52:10.405+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : Starting BookstoreApplication using Java 21.0.11 with PID 28940 (C:\Users\91997\OneDrive\Desktop\bookstore\target\classes started by 91997 in C:\Users\91997\OneDrive\Desktop\bookstore)
+2026-06-26T13:52:10.406+05:30 DEBUG 28940 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : Running with Spring Boot v3.3.0, Spring v6.1.8
+2026-06-26T13:52:10.407+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-26T13:52:10.456+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-26T13:52:10.456+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-26T13:52:12.481+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-26T13:52:12.591+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 102 ms. Found 11 JPA repository interfaces.
+2026-06-26T13:52:13.607+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-06-26T13:52:13.621+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-26T13:52:13.622+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.24]
+2026-06-26T13:52:13.696+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2026-06-26T13:52:13.696+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3239 ms
+2026-06-26T13:52:14.163+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-26T13:52:14.431+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@8344201
+2026-06-26T13:52:14.433+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-26T13:52:14.602+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-26T13:52:14.733+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-06-26T13:52:14.788+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-26T13:52:15.220+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-26T13:52:15.308+05:30  WARN 28940 --- [Online Bookstore API] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-26T13:52:17.120+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-26T13:52:17.188+05:30 DEBUG 28940 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table books 
+       modify column description TEXT
+2026-06-26T13:52:17.220+05:30 DEBUG 28940 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table categories 
+       modify column description TEXT
+2026-06-26T13:52:17.237+05:30 DEBUG 28940 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table orders 
+       modify column notes TEXT
+2026-06-26T13:52:17.252+05:30 DEBUG 28940 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table orders 
+       modify column shipping_address TEXT
+2026-06-26T13:52:17.267+05:30 DEBUG 28940 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table orders 
+       modify column status enum ('CANCELLED','CONFIRMED','DELIVERED','PENDING','PROCESSING','REFUNDED','SHIPPED') not null
+2026-06-26T13:52:17.280+05:30 DEBUG 28940 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table payments 
+       modify column gateway_response TEXT
+2026-06-26T13:52:17.289+05:30 DEBUG 28940 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table payments 
+       modify column method enum ('COD','CREDIT_CARD','DEBIT_CARD','NET_BANKING','UPI','WALLET') not null
+2026-06-26T13:52:17.297+05:30 DEBUG 28940 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table payments 
+       modify column status enum ('FAILED','PENDING','REFUNDED','SUCCESS') not null
+2026-06-26T13:52:17.306+05:30 DEBUG 28940 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table reviews 
+       modify column comment TEXT
+2026-06-26T13:52:17.316+05:30 DEBUG 28940 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table users 
+       modify column address TEXT
+2026-06-26T13:52:17.331+05:30 DEBUG 28940 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table users 
+       modify column role enum ('ADMIN','CUSTOMER') not null
+2026-06-26T13:52:17.482+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-26T13:52:18.028+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-26T13:52:21.007+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-26T13:52:21.020+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-06-26T13:52:21.138+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/api'
+2026-06-26T13:52:21.153+05:30  INFO 28940 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : Started BookstoreApplication in 11.33 seconds (process running for 12.491)
+2026-06-26T13:52:21.711+05:30  INFO 28940 --- [Online Bookstore API] [RMI TCP Connection(2)-10.177.90.160] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-26T13:52:21.712+05:30  INFO 28940 --- [Online Bookstore API] [RMI TCP Connection(2)-10.177.90.160] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-26T13:52:21.719+05:30  INFO 28940 --- [Online Bookstore API] [RMI TCP Connection(2)-10.177.90.160] o.s.web.servlet.DispatcherServlet        : Completed initialization in 6 ms
+2026-06-26T13:59:44.752+05:30  INFO 28940 --- [Online Bookstore API] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-26T13:59:44.759+05:30  INFO 28940 --- [Online Bookstore API] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-26T13:59:44.770+05:30  INFO 28940 --- [Online Bookstore API] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-06-26T13:59:47.813+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : Starting BookstoreApplication using Java 21.0.11 with PID 27688 (C:\Users\91997\OneDrive\Desktop\bookstore\target\classes started by 91997 in C:\Users\91997\OneDrive\Desktop\bookstore)
+2026-06-26T13:59:47.815+05:30 DEBUG 27688 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : Running with Spring Boot v3.3.0, Spring v6.1.8
+2026-06-26T13:59:47.816+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-26T13:59:47.889+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-26T13:59:47.890+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-26T13:59:49.664+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-26T13:59:49.780+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 108 ms. Found 11 JPA repository interfaces.
+2026-06-26T13:59:50.928+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-06-26T13:59:50.944+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-26T13:59:50.944+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.24]
+2026-06-26T13:59:51.021+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2026-06-26T13:59:51.022+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3132 ms
+2026-06-26T13:59:51.327+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-26T13:59:51.560+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7afffa76
+2026-06-26T13:59:51.564+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-26T13:59:51.952+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-26T13:59:52.145+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-06-26T13:59:52.270+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-26T13:59:53.090+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-26T13:59:53.319+05:30  WARN 27688 --- [Online Bookstore API] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-26T13:59:56.271+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-26T13:59:56.380+05:30 DEBUG 27688 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table books 
+       modify column description TEXT
+2026-06-26T13:59:56.570+05:30 DEBUG 27688 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table categories 
+       modify column description TEXT
+2026-06-26T13:59:56.708+05:30 DEBUG 27688 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table orders 
+       modify column notes TEXT
+2026-06-26T13:59:56.758+05:30 DEBUG 27688 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table orders 
+       modify column shipping_address TEXT
+2026-06-26T13:59:56.773+05:30 DEBUG 27688 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table orders 
+       modify column status enum ('CANCELLED','CONFIRMED','DELIVERED','PENDING','PROCESSING','REFUNDED','SHIPPED') not null
+2026-06-26T13:59:56.791+05:30 DEBUG 27688 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table payments 
+       modify column gateway_response TEXT
+2026-06-26T13:59:56.801+05:30 DEBUG 27688 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table payments 
+       modify column method enum ('COD','CREDIT_CARD','DEBIT_CARD','NET_BANKING','UPI','WALLET') not null
+2026-06-26T13:59:56.818+05:30 DEBUG 27688 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table payments 
+       modify column status enum ('FAILED','PENDING','REFUNDED','SUCCESS') not null
+2026-06-26T13:59:56.828+05:30 DEBUG 27688 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table reviews 
+       modify column comment TEXT
+2026-06-26T13:59:56.840+05:30 DEBUG 27688 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table users 
+       modify column address TEXT
+2026-06-26T13:59:56.861+05:30 DEBUG 27688 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table users 
+       modify column role enum ('ADMIN','CUSTOMER') not null
+2026-06-26T13:59:57.084+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-26T13:59:58.040+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-26T14:00:02.999+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-26T14:00:03.025+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-06-26T14:00:03.227+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/api'
+2026-06-26T14:00:03.252+05:30  INFO 27688 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : Started BookstoreApplication in 16.168 seconds (process running for 17.788)
+2026-06-26T14:00:03.735+05:30  INFO 27688 --- [Online Bookstore API] [RMI TCP Connection(2)-10.177.90.160] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-26T14:00:03.735+05:30  INFO 27688 --- [Online Bookstore API] [RMI TCP Connection(2)-10.177.90.160] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-26T14:00:03.739+05:30  INFO 27688 --- [Online Bookstore API] [RMI TCP Connection(2)-10.177.90.160] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2026-06-26T14:02:01.782+05:30  INFO 27688 --- [Online Bookstore API] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-26T14:02:01.788+05:30  INFO 27688 --- [Online Bookstore API] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-26T14:02:01.794+05:30  INFO 27688 --- [Online Bookstore API] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-06-26T14:02:42.212+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : Starting BookstoreApplication using Java 21.0.11 with PID 26872 (C:\Users\91997\OneDrive\Desktop\bookstore\target\classes started by 91997 in C:\Users\91997\OneDrive\Desktop\bookstore)
+2026-06-26T14:02:42.214+05:30 DEBUG 26872 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : Running with Spring Boot v3.3.0, Spring v6.1.8
+2026-06-26T14:02:42.215+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-26T14:02:42.272+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-26T14:02:42.273+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-26T14:02:43.669+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-26T14:02:43.781+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 105 ms. Found 11 JPA repository interfaces.
+2026-06-26T14:02:44.878+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-06-26T14:02:44.896+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-26T14:02:44.896+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.24]
+2026-06-26T14:02:44.975+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2026-06-26T14:02:44.975+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2701 ms
+2026-06-26T14:02:45.402+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-26T14:02:45.630+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7342d610
+2026-06-26T14:02:45.633+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-26T14:02:45.823+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-26T14:02:45.934+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-06-26T14:02:45.984+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-26T14:02:46.350+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-26T14:02:46.422+05:30  WARN 26872 --- [Online Bookstore API] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-26T14:02:47.552+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-26T14:02:47.594+05:30 DEBUG 26872 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table books 
+       modify column description TEXT
+2026-06-26T14:02:47.612+05:30 DEBUG 26872 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table categories 
+       modify column description TEXT
+2026-06-26T14:02:47.624+05:30 DEBUG 26872 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table orders 
+       modify column notes TEXT
+2026-06-26T14:02:47.632+05:30 DEBUG 26872 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table orders 
+       modify column shipping_address TEXT
+2026-06-26T14:02:47.644+05:30 DEBUG 26872 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table orders 
+       modify column status enum ('CANCELLED','CONFIRMED','DELIVERED','PENDING','PROCESSING','REFUNDED','SHIPPED') not null
+2026-06-26T14:02:47.655+05:30 DEBUG 26872 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table payments 
+       modify column gateway_response TEXT
+2026-06-26T14:02:47.664+05:30 DEBUG 26872 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table payments 
+       modify column method enum ('COD','CREDIT_CARD','DEBIT_CARD','NET_BANKING','UPI','WALLET') not null
+2026-06-26T14:02:47.671+05:30 DEBUG 26872 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table payments 
+       modify column status enum ('FAILED','PENDING','REFUNDED','SUCCESS') not null
+2026-06-26T14:02:47.677+05:30 DEBUG 26872 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table reviews 
+       modify column comment TEXT
+2026-06-26T14:02:47.685+05:30 DEBUG 26872 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table users 
+       modify column address TEXT
+2026-06-26T14:02:47.695+05:30 DEBUG 26872 --- [Online Bookstore API] [restartedMain] org.hibernate.SQL                        : 
+    alter table users 
+       modify column role enum ('ADMIN','CUSTOMER') not null
+2026-06-26T14:02:47.831+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-26T14:02:48.135+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-26T14:02:49.679+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-26T14:02:49.689+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-06-26T14:02:49.763+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/api'
+2026-06-26T14:02:49.774+05:30  INFO 26872 --- [Online Bookstore API] [restartedMain] com.bookstore.BookstoreApplication       : Started BookstoreApplication in 8.016 seconds (process running for 8.83)
+2026-06-26T14:02:50.293+05:30  INFO 26872 --- [Online Bookstore API] [RMI TCP Connection(1)-10.177.90.160] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-26T14:02:50.294+05:30  INFO 26872 --- [Online Bookstore API] [RMI TCP Connection(1)-10.177.90.160] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-26T14:02:50.297+05:30  INFO 26872 --- [Online Bookstore API] [RMI TCP Connection(1)-10.177.90.160] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-06-26T14:03:04.681+05:30 ERROR 26872 --- [Online Bookstore API] [http-nio-8080-exec-3] c.b.exception.GlobalExceptionHandler     : Unhandled error: 
+
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource .
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.24.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.24.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:389) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-06-26T14:03:04.746+05:30  WARN 26872 --- [Online Bookstore API] [http-nio-8080-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource .]
+2026-06-26T14:03:19.382+05:30 ERROR 26872 --- [Online Bookstore API] [http-nio-8080-exec-6] c.b.exception.GlobalExceptionHandler     : Unhandled error: 
+
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource .
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.24.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.24.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:389) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-06-26T14:03:19.386+05:30  WARN 26872 --- [Online Bookstore API] [http-nio-8080-exec-6] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource .]
+2026-06-26T14:03:32.236+05:30 ERROR 26872 --- [Online Bookstore API] [http-nio-8080-exec-8] c.b.exception.GlobalExceptionHandler     : Unhandled error: 
+
+org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public org.springframework.http.ResponseEntity<com.bookstore.util.ApiResponse<com.bookstore.dto.response.BookResponse>> com.bookstore.controller.BookController.addBook(com.bookstore.dto.request.BookRequest,java.lang.String)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor.readWithMessageConverters(RequestResponseBodyMethodProcessor.java:164) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor.resolveArgument(RequestResponseBodyMethodProcessor.java:135) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:224) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:178) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.24.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.24.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:389) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-06-26T14:03:32.239+05:30  WARN 26872 --- [Online Bookstore API] [http-nio-8080-exec-8] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public org.springframework.http.ResponseEntity<com.bookstore.util.ApiResponse<com.bookstore.dto.response.BookResponse>> com.bookstore.controller.BookController.addBook(com.bookstore.dto.request.BookRequest,java.lang.String)]
+2026-06-26T14:05:14.212+05:30 ERROR 26872 --- [Online Bookstore API] [http-nio-8080-exec-10] c.b.exception.GlobalExceptionHandler     : Unhandled error: 
+
+org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' is not supported
+	at org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.handleNoMatch(RequestMappingInfoHandlerMapping.java:267) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.lookupHandlerMethod(AbstractHandlerMethodMapping.java:441) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.getHandlerInternal(AbstractHandlerMethodMapping.java:382) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.getHandlerInternal(RequestMappingInfoHandlerMapping.java:127) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.getHandlerInternal(RequestMappingInfoHandlerMapping.java:68) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.handler.AbstractHandlerMapping.getHandler(AbstractHandlerMapping.java:507) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.DispatcherServlet.getHandler(DispatcherServlet.java:1283) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1065) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.24.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.24.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:389) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-06-26T14:05:14.215+05:30  WARN 26872 --- [Online Bookstore API] [http-nio-8080-exec-10] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' is not supported]
+2026-06-26T14:05:21.049+05:30 DEBUG 26872 --- [Online Bookstore API] [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        b1_0.id,
+        b1_0.active,
+        b1_0.author,
+        b1_0.average_rating,
+        b1_0.category_id,
+        b1_0.cover_image_url,
+        b1_0.created_at,
+        b1_0.description,
+        b1_0.discount_price,
+        b1_0.isbn,
+        b1_0.language,
+        b1_0.pages,
+        b1_0.price,
+        b1_0.published_date,
+        b1_0.publisher,
+        b1_0.title,
+        b1_0.total_reviews,
+        b1_0.updated_at 
+    from
+        books b1_0 
+    where
+        b1_0.id=?
+2026-06-26T14:05:21.208+05:30 DEBUG 26872 --- [Online Bookstore API] [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        i1_0.id,
+        i1_0.book_id,
+        i1_0.low_stock_threshold,
+        i1_0.quantity,
+        i1_0.updated_at 
+    from
+        inventory i1_0 
+    where
+        i1_0.book_id=?
+2026-06-26T14:05:21.219+05:30 ERROR 26872 --- [Online Bookstore API] [http-nio-8080-exec-2] c.b.exception.GlobalExceptionHandler     : Unhandled error: 
+
+org.hibernate.LazyInitializationException: could not initialize proxy [com.bookstore.entity.Category#1] - no Session
+	at org.hibernate.proxy.AbstractLazyInitializer.initialize(AbstractLazyInitializer.java:165) ~[hibernate-core-6.5.2.Final.jar:6.5.2.Final]
+	at org.hibernate.proxy.AbstractLazyInitializer.getImplementation(AbstractLazyInitializer.java:314) ~[hibernate-core-6.5.2.Final.jar:6.5.2.Final]
+	at org.hibernate.proxy.pojo.bytebuddy.ByteBuddyInterceptor.intercept(ByteBuddyInterceptor.java:44) ~[hibernate-core-6.5.2.Final.jar:6.5.2.Final]
+	at org.hibernate.proxy.ProxyConfiguration$InterceptorDispatcher.intercept(ProxyConfiguration.java:102) ~[hibernate-core-6.5.2.Final.jar:6.5.2.Final]
+	at com.bookstore.entity.Category$HibernateProxy$lCuJDF7p.getName(Unknown Source) ~[classes/:na]
+	at com.bookstore.service.impl.BookServiceImpl.mapToResponse(BookServiceImpl.java:193) ~[classes/:na]
+	at com.bookstore.service.impl.BookServiceImpl.getBookById(BookServiceImpl.java:80) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:354) ~[spring-aop-6.1.8.jar:6.1.8]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:716) ~[spring-aop-6.1.8.jar:6.1.8]
+	at com.bookstore.service.impl.BookServiceImpl$$SpringCGLIB$$0.getBookById(<generated>) ~[classes/:na]
+	at com.bookstore.controller.BookController.getBookById(BookController.java:54) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.24.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.1.8.jar:6.1.8]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.24.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.8.jar:6.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:389) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.24.jar:10.1.24]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-06-26T14:05:21.223+05:30  WARN 26872 --- [Online Bookstore API] [http-nio-8080-exec-2] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.hibernate.LazyInitializationException: could not initialize proxy [com.bookstore.entity.Category#1] - no Session]
+2026-06-26T14:11:38.018+05:30 DEBUG 26872 --- [Online Bookstore API] [http-nio-8080-exec-4] org.hibernate.SQL                        : 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.username=? 
+    limit
+        ?
+2026-06-26T14:11:38.031+05:30 ERROR 26872 --- [Online Bookstore API] [http-nio-8080-exec-4] c.b.exception.GlobalExceptionHandler     : Business validation exception: Username already exists
+2026-06-26T14:11:38.035+05:30  WARN 26872 --- [Online Bookstore API] [http-nio-8080-exec-4] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.bookstore.exception.BusinessException: Username already exists]
+2026-06-26T14:12:08.991+05:30 DEBUG 26872 --- [Online Bookstore API] [http-nio-8080-exec-6] org.hibernate.SQL                        : 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.username=? 
+    limit
+        ?
+2026-06-26T14:12:08.995+05:30 DEBUG 26872 --- [Online Bookstore API] [http-nio-8080-exec-6] org.hibernate.SQL                        : 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+    limit
+        ?
+2026-06-26T14:12:09.033+05:30 DEBUG 26872 --- [Online Bookstore API] [http-nio-8080-exec-6] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (active, address, created_at, email, first_name, last_name, password, phone, role, updated_at, username) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-06-26T14:12:09.088+05:30 DEBUG 26872 --- [Online Bookstore API] [http-nio-8080-exec-6] org.hibernate.SQL                        : 
+    insert 
+    into
+        carts
+        (created_at, updated_at, user_id) 
+    values
+        (?, ?, ?)
+2026-06-26T14:12:09.093+05:30 DEBUG 26872 --- [Online Bookstore API] [http-nio-8080-exec-6] org.hibernate.SQL                        : 
+    insert 
+    into
+        wishlists
+        (created_at, user_id) 
+    values
+        (?, ?)
+2026-06-26T14:16:46.400+05:30  INFO 26872 --- [Online Bookstore API] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-26T14:16:46.405+05:30  INFO 26872 --- [Online Bookstore API] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-26T14:16:46.414+05:30  INFO 26872 --- [Online Bookstore API] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
